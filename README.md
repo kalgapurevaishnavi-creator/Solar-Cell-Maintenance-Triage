@@ -29,8 +29,6 @@ not a validated solar-cell maintenance decision system.
 
 ## Project Structure
 - models/
-- dataset/
-- notebooks/
 - results/
 - reports/
 - app/
