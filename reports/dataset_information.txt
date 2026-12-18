@@ -1,0 +1,23 @@
+
+SOLAR CELL MAINTENANCE TRIAGE
+Dataset: ELPV Dataset
+
+Total Images: 2624
+Image Size: 300 x 300
+Image Type: Grayscale
+
+Defect Probability Distribution:
+0.000000    1508
+0.333333     295
+0.666667     106
+1.000000     715
+
+Cell Type Distribution:
+poly    1550
+mono    1074
+
+Training Images: 1679
+Validation Images: 420
+Testing Images: 525
+
+Dataset License: CC BY-NC-SA 4.0
